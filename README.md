@@ -2,7 +2,7 @@
 
 A tribute to DHH, the creator of Omarchy and Ruby on Rails, inspired by his 2014 Le Mans class victory. Asphalt black, Gulf blue, racing orange and Ruby red bring together motorsport, programming and Danish minimalism.
 
-![Stint 95 on Omarchy with a Ruby lap timer and the desktop dock](preview.png)
+![Stint 95 on Omarchy with Neovim, Fastfetch, Folio, CLIamp, Foot, btop and Lazygit](preview.png)
 
 ## Install
 
@@ -18,7 +18,7 @@ omarchy theme install https://github.com/leoreinaux/omarchy-stint-95-theme
 | **Ruby Escape** | **Harbour** |
 | ![A ruby Escape key](backgrounds/3-ruby-escape.jpg) | ![Copenhagen windows echo the tiling desktop](backgrounds/4-harbour.jpg) |
 
-The four wallpapers were generated for this independent tribute using OpenAI image generation and scaled to 1920 × 1080. The preview is a real Omarchy screenshot with fictional lap times.
+The four wallpapers were generated for this independent tribute using OpenAI image generation and scaled to 1920 × 1080. The preview is a real Omarchy screenshot with seven manually arranged windows.
 
 ## License
 
@@ -35,7 +35,7 @@ Uma homenagem independente a David Heinemeier Hansson e ao Omarchy. O nome vem d
 - **Ruby Escape** troca a tecla Esc por um rubi, uma referência ao Ruby on Rails e à navegação pelo teclado.
 - **Harbour** interpreta as janelas lado a lado do Hyprland como uma fachada no porto de Copenhague.
 
-Os fundos foram gerados com IA e ampliados para 1920 × 1080. A prévia é uma captura real do Omarchy com um programa Ruby e tempos de volta fictícios.
+Os fundos foram gerados com IA e ampliados para 1920 × 1080. A prévia é uma captura real do Omarchy com sete janelas organizadas manualmente.
 
 ## Referências
 
